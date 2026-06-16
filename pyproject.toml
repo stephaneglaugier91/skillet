@@ -45,11 +45,11 @@ Changelog = "https://github.com/stephaneglaugier91/skillet/releases"
 dev = [
     "mypy>=1.13",
     "pre-commit>=4.0",
-    "pytest>=8.3",
+    "pytest>=9.1.0",
     "pytest-cov>=6.0",
     # Keep aligned with the `rev:` in .pre-commit-config.yaml so CI's
     # `make pre-commit` and local `make lint` use the same version.
-    "ruff==0.15.13",
+    "ruff==0.15.17",
 ]
 
 [tool.hatch.build.targets.wheel]
